@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foo - Fast Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img src="images/chef.png" alt="Chef icon" class="header__logo-img">
+                <span class="header__logo-text">Foo</span>
+            </a>
+
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Menu</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Shop</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <div class="header__search search">
+                    <span class="search__icon">🔍</span>
+                    <input type="text" class="search__input" placeholder="Search">
+                </div>
+                <div class="header__cart cart">
+                    <span class="cart__icon">🛒</span>
+                    <span class="cart__badge">2</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный блок -->
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="hero__title-orange">Fast</span>
+                    <span class="hero__title-black">Food Delivery</span>
+                </h1>
+
+                <p class="hero__subtitle">
+                    Sed ut perspiciatis unde omnis iste natus sit<br>
+                    voluptatem accusantium doloremque laudantium
+                </p>
+
+                <div class="hero__buttons">
+                    <button class="hero__btn hero__btn--primary">Order Now</button>
+                    <button class="hero__btn hero__btn--secondary">
+                        <span class="hero__btn-icon">▶</span>
+                        Watch Video
+                    </button>
+                </div>
+
+                <div class="hero__rating">
+                    <div class="hero__stars">★★★★★</div>
+                    <div class="hero__rating-text">
+                        <span class="hero__rating-title">5 star rating</span>
+                        <span class="hero__rating-reviews">based on 1788 reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__image">
+                <img src="images/food.png" alt="Fast Food Illustration" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
